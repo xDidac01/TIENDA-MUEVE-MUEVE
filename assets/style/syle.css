@@ -1,0 +1,627 @@
+/* 
+ESTILOS TECHNO HARDCORE PARA MUEVE MUEVE
+Inspirado en la estética hardgroove, techno y cultura rave
+*/
+
+/* Variables de colores techno */
+:root {
+    --neon-purple: #bc13fe;
+    --neon-blue: #0ff0fc;
+    --neon-pink: #ff44cc;
+    --neon-green: #39ff14;
+    --dark-bg: #0a0a0a;
+    --dark-surface: #1a1a1a;
+    --accent-1: #8a2be2;
+    --accent-2: #4b0082;
+    --text-primary: #ffffff;
+    --text-secondary: #b0b0b0;
+    --glow-intensity: 0.8;
+}
+
+/* Reset y estilos base con estética techno */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', 'Rajdhani', 'Segoe UI', sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(120, 20, 220, 0.1) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(0, 240, 255, 0.1) 0%, transparent 20%),
+        linear-gradient(45deg, var(--dark-bg) 0%, #111111 100%);
+    position: relative;
+}
+
+/* Efecto de scanlines para fondo techno */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        repeating-linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.03) 0px,
+            rgba(0, 0, 0, 0.03) 1px,
+            transparent 1px,
+            transparent 2px
+        );
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.3;
+}
+
+/* NAVBAR TECHNO REDISEÑADA */
+.navbar {
+    background: rgba(10, 10, 10, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--neon-purple);
+    box-shadow: 
+        0 0 20px rgba(188, 19, 254, 0.3),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 1.8rem !important;
+    background: linear-gradient(45deg, var(--neon-purple), var(--neon-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 10px rgba(188, 19, 254, 0.5);
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.navbar-brand::after {
+    content: "▮";
+    color: var(--neon-green);
+    margin-left: 5px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-primary) !important;
+    font-weight: 600;
+    font-family: 'Rajdhani', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem !important;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar-nav .nav-link::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--neon-pink), transparent);
+    transition: left 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::before {
+    left: 100%;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--neon-blue) !important;
+    text-shadow: 0 0 10px rgba(15, 240, 252, 0.7);
+    transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link.active {
+    background: rgba(188, 19, 254, 0.1);
+    border: 1px solid var(--neon-purple);
+    box-shadow: 0 0 15px rgba(188, 19, 254, 0.4);
+}
+
+/* Badge del carrito con efecto neón */
+.badge {
+    background: linear-gradient(45deg, var(--neon-pink), var(--neon-purple)) !important;
+    color: black !important;
+    font-weight: 700;
+    box-shadow: 0 0 10px rgba(255, 68, 204, 0.7);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* HERO SECTION TECHNO */
+.hero-section {
+    background: 
+        radial-gradient(ellipse at center, rgba(74, 0, 224, 0.2) 0%, transparent 70%),
+        linear-gradient(135deg, #0a0a0a 0%, #1a0033 100%);
+    position: relative;
+    overflow: hidden;
+    padding: 150px 0 100px;
+    margin-top: -76px;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        linear-gradient(90deg, transparent 98%, var(--neon-blue) 100%),
+        linear-gradient(0deg, transparent 98%, var(--neon-purple) 100%);
+    background-size: 50px 50px;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.hero-section h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 4rem;
+    background: linear-gradient(45deg, var(--neon-purple), var(--neon-blue), var(--neon-pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 30px rgba(188, 19, 254, 0.5);
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+.hero-section .lead {
+    font-size: 1.3rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+    font-weight: 300;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* BOTONES TECHNO REDISEÑADOS */
+.btn-primary {
+    background: linear-gradient(45deg, var(--neon-purple), var(--accent-1));
+    border: none;
+    border-radius: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 15px 30px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 
+        0 0 20px rgba(188, 19, 254, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.btn-primary::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 
+        0 0 30px rgba(188, 19, 254, 0.6),
+        0 5px 15px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(45deg, var(--neon-pink), var(--neon-purple));
+}
+
+.btn-outline-primary {
+    background: transparent;
+    border: 2px solid var(--neon-blue);
+    color: var(--neon-blue);
+    border-radius: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 13px 28px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-outline-primary::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(15, 240, 252, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-outline-primary:hover::before {
+    left: 100%;
+}
+
+.btn-outline-primary:hover {
+    background: rgba(15, 240, 252, 0.1);
+    box-shadow: 0 0 20px rgba(15, 240, 252, 0.4);
+    transform: translateY(-3px);
+    color: var(--text-primary);
+}
+
+/* TARJETAS DE PRODUCTOS TECHNO */
+.card {
+    background: rgba(26, 26, 26, 0.8);
+    border: 1px solid rgba(188, 19, 254, 0.3);
+    border-radius: 0;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--neon-purple), var(--neon-blue), var(--neon-pink));
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.card:hover::before {
+    transform: scaleX(1);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: var(--neon-purple);
+    box-shadow: 
+        0 10px 30px rgba(188, 19, 254, 0.3),
+        0 0 20px rgba(188, 19, 254, 0.2);
+}
+
+.card img {
+    filter: grayscale(0.3) contrast(1.1);
+    transition: all 0.3s ease;
+}
+
+.card:hover img {
+    filter: grayscale(0) contrast(1.2) brightness(1.1);
+    transform: scale(1.05);
+}
+
+.card-title {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    color: var(--neon-blue);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-text {
+    color: var(--text-secondary);
+}
+
+/* PRECIOS CON ESTILO TECHNO */
+.h5.text-primary {
+    color: var(--neon-green) !important;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(57, 255, 20, 0.5);
+    background: rgba(57, 255, 20, 0.1);
+    padding: 5px 15px;
+    border: 1px solid rgba(57, 255, 20, 0.3);
+}
+
+/* SECCIONES */
+section {
+    padding: 100px 0;
+    position: relative;
+}
+
+.bg-light {
+    background: rgba(30, 30, 30, 0.9) !important;
+    border-top: 1px solid rgba(188, 19, 254, 0.2);
+    border-bottom: 1px solid rgba(188, 19, 254, 0.2);
+}
+
+/* TÍTULOS DE SECCIÓN */
+.display-5, .display-6 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    position: relative;
+    margin-bottom: 3rem;
+}
+
+.display-5::after, .display-6::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--neon-purple), var(--neon-blue));
+}
+
+.text-center .display-5::after, .text-center .display-6::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* FOOTER TECHNO */
+footer {
+    background: linear-gradient(180deg, #0a0a0a 0%, #000000 100%);
+    border-top: 1px solid var(--neon-purple);
+    position: relative;
+    overflow: hidden;
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--neon-blue), transparent);
+}
+
+.social-links a {
+    position: relative;
+    padding-left: 25px;
+    transition: all 0.3s ease;
+}
+
+.social-links a::before {
+    content: "▶";
+    position: absolute;
+    left: 0;
+    color: var(--neon-green);
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--neon-blue) !important;
+    text-shadow: 0 0 10px rgba(15, 240, 252, 0.7);
+    transform: translateX(5px);
+}
+
+.social-links a:hover::before {
+    transform: translateX(3px);
+}
+
+/* CARRITO TECHNO */
+.cart-item {
+    background: rgba(26, 26, 26, 0.8);
+    border: 1px solid rgba(15, 240, 252, 0.3);
+    border-radius: 0;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.cart-item:hover {
+    border-color: var(--neon-blue);
+    box-shadow: 0 0 20px rgba(15, 240, 252, 0.2);
+}
+
+.quantity-controls button {
+    background: transparent;
+    border: 1px solid var(--neon-purple);
+    color: var(--neon-purple);
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+
+.quantity-controls button:hover {
+    background: var(--neon-purple);
+    color: black;
+    box-shadow: 0 0 10px rgba(188, 19, 254, 0.5);
+}
+
+/* ESTADO DE CARRITO VACÍO */
+.empty-cart {
+    background: rgba(26, 26, 26, 0.6);
+    border: 2px dashed rgba(188, 19, 254, 0.3);
+    padding: 60px 20px;
+    position: relative;
+}
+
+.empty-cart::before {
+    content: "║║";
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: var(--neon-purple);
+    font-size: 1.5rem;
+    opacity: 0.5;
+}
+
+.empty-cart::after {
+    content: "║║";
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: var(--neon-purple);
+    font-size: 1.5rem;
+    opacity: 0.5;
+}
+
+/* EFECTOS DE TEXTO NEÓN */
+.neon-text {
+    text-shadow: 
+        0 0 5px currentColor,
+        0 0 10px currentColor,
+        0 0 20px currentColor,
+        0 0 40px currentColor;
+}
+
+.neon-purple { color: var(--neon-purple); }
+.neon-blue { color: var(--neon-blue); }
+.neon-pink { color: var(--neon-pink); }
+.neon-green { color: var(--neon-green); }
+
+/* ANIMACIONES TECHNO */
+@keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(-2px, -2px); }
+    60% { transform: translate(2px, 2px); }
+    80% { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+}
+
+.glitch:hover {
+    animation: glitch 0.3s infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.float {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* RESPONSIVE TECHNO */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-section {
+        padding: 120px 0 60px;
+        text-align: center;
+    }
+    
+    .navbar-brand {
+        font-size: 1.4rem !important;
+    }
+    
+    .display-5 {
+        font-size: 2.5rem;
+    }
+    
+    section {
+        padding: 60px 0;
+    }
+    
+    .btn-primary, .btn-outline-primary {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+/* EFECTO DE PARTÍCULAS (simulado con CSS) */
+.particles::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(circle at 20% 30%, var(--neon-purple) 1px, transparent 1px),
+        radial-gradient(circle at 80% 70%, var(--neon-blue) 1px, transparent 1px),
+        radial-gradient(circle at 40% 80%, var(--neon-pink) 1px, transparent 1px);
+    background-size: 50px 50px, 70px 70px, 30px 30px;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+/* SCROLLBAR PERSONALIZADO */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, var(--neon-purple), var(--neon-blue));
+    border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, var(--neon-pink), var(--neon-purple));
+}
+
+/* EFECTOS DE FOCO Y SELECCIÓN */
+::selection {
+    background: rgba(188, 19, 254, 0.3);
+    color: var(--text-primary);
+}
+
+/* LOADING STATES */
+.loading {
+    position: relative;
+    overflow: hidden;
+}
+
+.loading::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(188, 19, 254, 0.2), transparent);
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* MODAL TECHNO */
+.modal-content {
+    background: var(--dark-surface);
+    border: 1px solid var(--neon-purple);
+    border-radius: 0;
+    color: var(--text-primary);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--neon-purple);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--neon-purple);
+}
+
+.btn-close {
+    filter: invert(1);
+}
